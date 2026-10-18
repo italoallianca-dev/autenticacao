@@ -120,6 +120,13 @@
             "salt": "5Z44nSzA",
             "expira": "2026-07-31",
             "ativo": true
+        },
+        {
+            "login": "NOVA",
+            "senha_hash": "95e3be648e3f0e87e26865dd9ca5e6f82a17999afccb675bb3943950d2ede22f",
+            "salt": "5xpHfOfm",
+            "expira": "2027-02-15",
+            "ativo": true
         }
     ]
 }
