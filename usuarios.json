@@ -127,6 +127,13 @@
             "salt": "5xpHfOfm",
             "expira": "2027-02-15",
             "ativo": true
+        },
+        {
+            "login": "MATHEUS",
+            "senha_hash": "4fe930e869b945a36c206035425fcf2b5d6c9b91bb84187bfbe84bae58ac8c2c",
+            "salt": "DBxNuO8y",
+            "expira": "2027-01-14",
+            "ativo": true
         }
     ]
 }
